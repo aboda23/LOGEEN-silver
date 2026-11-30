@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #0B0B0C;
+    --bg-charcoal: #121214;
+    --bg-elevated: #17171A;
+    --bg-alabaster: #EFECE7;
+    --ink-ivory: #F5F2EE;
+    --ink-muted: #A6A098;
+    --ink-dim: #736E67;
+    --silver-warm: #D9D2C8;
+    --silver-bright: #ECE8E2;
+    --hairline: rgba(255, 255, 255, 0.08);
+    --hairline-strong: rgba(255, 255, 255, 0.16);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #0B0B0C;
+    color: #F5F2EE;
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #0B0B0C;
+  }
+}
+
+.font-serif-luxury {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-bodoni {
+  font-family: 'Bodoni Moda', Georgia, serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-script-classic {
+  font-family: 'Great Vibes', cursive;
+}
+
+.font-script-allura {
+  font-family: 'Allura', cursive;
+}
+
+.font-script-brush {
+  font-family: 'Alex Brush', cursive;
+}
+
+/* Subtle metallic silver text gradient */
+.text-silver-metallic {
+  background: linear-gradient(135deg, #ffffff 0%, #dcd6ce 45%, #a8a199 75%, #f5f2ee 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Silver pendant realistic metallic sheen */
+.pendant-silver-polished {
+  background: linear-gradient(160deg, #ffffff 0%, #d8d4ce 35%, #9d9a95 55%, #f2efea 80%, #b8b3ac 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.28)) drop-shadow(0 1px 1px rgba(255, 255, 255, 0.35));
+}
+
+.pendant-silver-matte {
+  background: linear-gradient(160deg, #e5e2dc 0%, #c4c0b9 45%, #9e9a93 75%, #dad6cf 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 5px 12px rgba(0, 0, 0, 0.24));
+}
+
+.pendant-silver-oxidized {
+  background: linear-gradient(160deg, #c9c4bc 0%, #7d7872 45%, #4a4744 75%, #b5b0a8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.36));
+}
+
+.pendant-gold-vermeil {
+  background: linear-gradient(160deg, #fff4d2 0%, #dfbe78 38%, #a6823a 60%, #f5dfa8 85%, #b89448 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.28));
+}
+
+.pendant-rose-vermeil {
+  background: linear-gradient(160deg, #ffe7de 0%, #dfa692 38%, #a96d59 60%, #f3c8b8 85%, #b67d6a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.28));
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0B0C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2C2C30;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4A4A50;
+}
